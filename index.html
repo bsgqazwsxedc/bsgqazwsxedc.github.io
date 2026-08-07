@@ -1,20 +1,168 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fan Yiran</title>
+  <meta name="description" content="范一然，中国科学技术大学硕士研究生。">
+  <title>范一然 | Fan Yiran</title>
   <style>
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #fafafa; color: #1f2937; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
-    main { text-align: center; padding: 2rem; }
-    h1 { margin: 0; font-size: clamp(2rem, 7vw, 4rem); letter-spacing: -.04em; }
-    p { color: #6b7280; }
+    :root {
+      --ink: #18222d;
+      --muted: #647184;
+      --line: #dfe5eb;
+      --accent: #1769aa;
+      --accent-soft: #edf6fc;
+      --paper: #ffffff;
+      --sidebar: #f6f8fa;
+      --max: 1120px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .layout { max-width: var(--max); margin: 0 auto; display: grid; grid-template-columns: 285px minmax(0, 1fr); min-height: 100vh; }
+    aside {
+      padding: 56px 34px;
+      background: var(--sidebar);
+      border-right: 1px solid var(--line);
+    }
+    .avatar {
+      width: 132px;
+      height: 132px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      margin-bottom: 24px;
+      border: 5px solid #fff;
+      box-shadow: 0 4px 20px rgba(24, 34, 45, .12);
+    }
+    h1 { margin: 0; font-size: 1.75rem; line-height: 1.25; letter-spacing: -.02em; }
+    .latin { margin-top: 3px; color: var(--muted); font-size: 1rem; }
+    .role { margin: 18px 0 0; font-weight: 650; }
+    .motto { margin: 2px 0 0; color: var(--muted); }
+    nav { margin: 34px 0; display: grid; gap: 8px; }
+    nav a { color: var(--ink); font-weight: 600; }
+    .contact { padding-top: 22px; border-top: 1px solid var(--line); color: var(--muted); font-size: .93rem; }
+    .contact a { overflow-wrap: anywhere; }
+    main { padding: 54px 64px 72px; min-width: 0; }
+    section { padding: 0 0 34px; margin: 0 0 34px; border-bottom: 1px solid var(--line); }
+    section:last-of-type { border-bottom: 0; }
+    h2 { margin: 0 0 18px; font-size: 1.55rem; letter-spacing: -.02em; }
+    h2::after { content: ""; display: block; width: 42px; height: 3px; margin-top: 9px; background: var(--accent); border-radius: 2px; }
+    p { margin: 0 0 12px; }
+    .timeline { display: grid; gap: 18px; }
+    .edu { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 18px; }
+    .edu strong { display: block; }
+    .date { color: var(--muted); white-space: nowrap; }
+    .card { padding: 20px 22px; border: 1px solid var(--line); border-radius: 12px; background: #fff; box-shadow: 0 4px 18px rgba(24, 34, 45, .045); }
+    .card + .card { margin-top: 16px; }
+    .card h3 { margin: 0 0 4px; font-size: 1.08rem; line-height: 1.45; }
+    .meta { color: var(--muted); font-size: .92rem; margin-bottom: 9px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 13px; }
+    .tag { padding: 3px 9px; color: #235578; background: var(--accent-soft); border-radius: 999px; font-size: .82rem; }
+    .skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .skill { padding: 13px 15px; border-left: 3px solid var(--accent); background: #f8fafc; }
+    .skill strong { display: block; margin-bottom: 2px; }
+    .small { color: var(--muted); font-size: .9rem; }
+    footer { color: var(--muted); font-size: .85rem; }
+    @media (max-width: 820px) {
+      .layout { grid-template-columns: 1fr; }
+      aside { padding: 34px 24px; border-right: 0; border-bottom: 1px solid var(--line); }
+      .avatar { width: 104px; height: 104px; }
+      nav { grid-template-columns: repeat(3, auto); justify-content: start; margin: 22px 0; }
+      main { padding: 36px 24px 56px; }
+    }
+    @media (max-width: 560px) {
+      .edu { grid-template-columns: 1fr; gap: 2px; }
+      .skills { grid-template-columns: 1fr; }
+      nav { grid-template-columns: repeat(2, auto); column-gap: 18px; }
+    }
   </style>
 </head>
 <body>
-  <main>
-    <h1>Fan Yiran</h1>
-    <p>Personal website — coming soon.</p>
-  </main>
+  <div class="layout">
+    <aside>
+      <img class="avatar" src="https://avatars.githubusercontent.com/u/50237568?v=4" alt="范一然的 GitHub 头像">
+      <h1>范一然</h1>
+      <div class="latin">Fan Yiran</div>
+      <p class="role">Master's Student @ USTC</p>
+      <p class="motto">Learning, building, and understanding.</p>
+      <nav aria-label="页面导航">
+        <a href="#about">关于我</a>
+        <a href="#education">教育经历</a>
+        <a href="#work">研究与项目</a>
+        <a href="#skills">技术能力</a>
+        <a href="#honors">荣誉</a>
+      </nav>
+      <div class="contact">
+        <div>GitHub</div>
+        <a href="https://github.com/bsgqazwsxedc">@bsgqazwsxedc</a>
+      </div>
+    </aside>
+
+    <main>
+      <section id="about">
+        <h2>👋 关于我</h2>
+        <p>我目前就读于中国科学技术大学人工智能与数据科学学院，攻读电子信息硕士（大数据技术与工程方向），预计于 2027 年 7 月毕业。</p>
+        <p>本科毕业于中国科学技术大学少年班学院，获数据科学与大数据技术专业理学学士学位。目前的学习与实践主要涉及大模型路由机制分析和中文事件抽取。</p>
+      </section>
+
+      <section id="education">
+        <h2>🎓 教育经历</h2>
+        <div class="timeline">
+          <div class="edu">
+            <div><strong>中国科学技术大学 · 人工智能与数据科学学院</strong>电子信息硕士（大数据技术与工程方向）</div>
+            <div class="date">2024.09–2027.07（预计）</div>
+          </div>
+          <div class="edu">
+            <div><strong>中国科学技术大学 · 少年班学院</strong>数据科学与大数据技术 · 理学学士</div>
+            <div class="date">2020.09–2024.06</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="work">
+        <h2>🚀 研究与项目</h2>
+        <article class="card">
+          <h3>Induction-Sensitive Routing: Causal Evidence from Sparse MoE Transformers</h3>
+          <div class="meta">2026.01–2026.06 · AAAI 2027 在投 · 第一作者</div>
+          <p>研究 induction circuit 对 MoE 专家选择的因果影响。在 Qwen1.5-MoE-A2.7B 与 DeepSeek-MoE-16B 上设计受控 ICL 任务、induction head 识别、zero ablation、activation patching 及随机头对照；四组设置中，消融引起的路由变化增量为 17.6–36.3 pp，反事实 patching 的定向路由恢复增量为 10.6–34.9 pp。</p>
+          <div class="tags"><span class="tag">MoE</span><span class="tag">Mechanistic Interpretability</span><span class="tag">Causal Intervention</span></div>
+        </article>
+        <article class="card">
+          <h3>基于 GlobalPointer 的两阶段事件抽取系统</h3>
+          <div class="meta">独立项目 · 2025.03–2025.06</div>
+          <p>基于 Chinese RoBERTa-wwm-ext 与 GlobalPointer，将事件抽取拆分为“触发词/事件类型识别—指定触发词下的论元识别”；通过携带事件类型的触发词标记实现条件化论元抽取，并结合 FGM、warmup、weight decay、多随机种子集成与规则后处理。两阶段验证集 Micro-F1 分别为 73.71% / 72.41%，实现从 JSON 输入到结构化事件输出的一键推理。</p>
+          <div class="tags"><span class="tag">NLP</span><span class="tag">GlobalPointer</span><span class="tag">PyTorch</span></div>
+        </article>
+      </section>
+
+      <section id="skills">
+        <h2>🧰 技术能力</h2>
+        <div class="skills">
+          <div class="skill"><strong>编程与数据</strong>Python · C++ · NumPy · Pandas · Matplotlib</div>
+          <div class="skill"><strong>深度学习</strong>PyTorch · Hugging Face Transformers · Transformer · Decoder-only</div>
+          <div class="skill"><strong>模型分析与实验</strong>TransformerLens · Hook · 对照实验 · Bootstrap · 误差分析</div>
+          <div class="skill"><strong>开发环境</strong>Linux · Git · Bash · Conda · Docker · 配置与日志管理</div>
+          <div class="skill"><strong>AI 辅助开发</strong>LLM Coding Agent · Codex</div>
+        </div>
+      </section>
+
+      <section id="honors">
+        <h2>🏆 荣誉与语言</h2>
+        <p>化学奥林匹克竞赛省一等奖（2018）</p>
+        <p>中国科学技术大学新生奖学金铜奖（2020）</p>
+        <p>TOEFL 100 / 120</p>
+      </section>
+
+      <footer>© 2026 Fan Yiran · Hosted on GitHub Pages</footer>
+    </main>
+  </div>
 </body>
 </html>
